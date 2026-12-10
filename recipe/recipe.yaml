@@ -16,7 +16,7 @@ source:
 
 build:
   # Not supported on win
-  number: 0
+  number: 1
   skip: win
 
 requirements:
@@ -33,7 +33,7 @@ requirements:
     - perl *
     - gettext-tools
     - if: build_platform != target_platform
-      then: 
+      then:
         - glib
         - gcab
         - libgsf
